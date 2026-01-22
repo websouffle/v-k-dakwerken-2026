@@ -1,0 +1,57 @@
+{
+  "name": "V.K Dakwerken",
+  "id1": "Kapellen",
+  "id2": "L17727802",
+  "slug": "V.K+Dakwerken",
+  "url": "https://www.goudengids.be/bedrijf/Kapellen/L17727802/V.K+Dakwerken/",
+  "email": "algemenedakwerkenverstricht@gmail.com",
+  "phone": "+3233347095",
+  "internationalPhone": "+3233347095",
+  "address": "Kapelsestraat 323",
+  "postalCode": "2950",
+  "city": "Kapellen",
+  "vatNumber": "BE0795821454",
+  "foundingDate": "2023-01-06",
+  "employeeCount": "0 of onbekend",
+  "companyStatus": "Actieve dossier",
+  "kboUrl": "https://kbopub.economie.fgov.be/kbopub/toonondernemingps.html?lang=nl&ondernemingsnummer=0795821454",
+  "categories": [
+    "Dakwerkers",
+    "Kapellen"
+  ],
+  "openingHours": {
+    "monday": "9:00 - 19:00",
+    "tuesday": "9:00 - 19:00",
+    "wednesday": "9:00 - 19:00",
+    "thursday": "9:00 - 19:00",
+    "friday": "9:00 - 19:00",
+    "saturday": "9:00 - 19:00",
+    "sunday": "9:00 - 19:00"
+  },
+  "socialMedia": {
+    "facebook": "https://www.facebook.com/Algemene Dakwerken Verstricht",
+    "instagram": "https://www.instagram.com/algemenedakwerkenverstricht"
+  },
+  "headerImage": "https://adserver.fcrmedia.com/www/images/43086a0c7888beb78a8318d1aaf89a65.png",
+  "galleryImages": [
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/466/062/466062586_coverimage.webp",
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/464/153/464153179_coverimage.webp",
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/434/228/434228051_coverimage.webp",
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/460/747/460747963_coverimage.webp",
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/434/229/434229275_coverimage.webp",
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/460/360/460360252_coverimage.webp",
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/457/724/457724344_coverimage.webp",
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/457/725/457725169_coverimage.webp",
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/455/940/455940448_coverimage.webp",
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/434/145/434145170_coverimage.webp",
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/434/228/434228011_coverimage.webp"
+  ],
+  "searchKeyword": "dakwerkers",
+  "scrapedAt": "2026-01-18T18:05:50.374Z",
+  "region": "flanders",
+  "preferredLanguage": "dutch",
+  "referenceUrl": "https://www.goudengids.be/bedrijf/Kapellen/L17727802/V.K+Dakwerken/",
+  "templateId": "D",
+  "seed": 2491784157,
+  "generatedAt": "2026-01-22T15:22:48.105Z"
+}
